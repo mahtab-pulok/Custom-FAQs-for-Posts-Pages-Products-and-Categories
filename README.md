@@ -1,1 +1,1 @@
-# Custom-FAQs-for-posts-Pages-Products-and-Categories
+# Custom-FAQs-for-Posts-Pages-Products-and-Categories
