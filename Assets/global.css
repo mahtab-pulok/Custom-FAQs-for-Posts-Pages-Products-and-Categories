@@ -1,0 +1,337 @@
+/* Custom Product FAQ - Global FAQs screen */
+.cpf-gf-table-wrap {
+	max-width: 960px;
+	overflow-x: auto;
+}
+.cpf-gf-table td {
+	vertical-align: middle;
+}
+.cpf-gf-actions {
+	white-space: nowrap;
+	width: 120px;
+}
+.cpf-gf-delete-form {
+	display: inline;
+	margin: 0;
+}
+.cpf-gf-delete-form .button-link {
+	vertical-align: baseline;
+}
+.cpf-gf-empty {
+	color: #646970;
+}
+
+.cpf-gf-form .form-table th {
+	width: 140px;
+}
+.cpf-gf-form input.large-text,
+.cpf-gf-form textarea.large-text {
+	max-width: 760px;
+	box-sizing: border-box;
+}
+
+/* Implement / Exclude row: dropdown on the left, the matching picker on its right */
+.cpf-gf-rule {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: flex-start;
+}
+.cpf-gf-rule select.cpf-gf-type {
+	min-width: 200px;
+}
+.cpf-gf-right {
+	position: relative;
+	flex: 1 1 320px;
+	max-width: 480px;
+	min-width: 0;
+}
+.cpf-gf-control[hidden] {
+	display: none;
+}
+
+/* Checkbox dropdown */
+.cpf-gf-ms {
+	position: relative;
+}
+.cpf-gf-ms-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	min-width: 240px;
+	text-align: left;
+}
+.cpf-gf-ms-toggle .dashicons {
+	flex: none;
+}
+.cpf-gf-ms-panel {
+	position: absolute;
+	z-index: 100;
+	top: 100%;
+	left: 0;
+	margin-top: 4px;
+	min-width: 280px;
+	max-width: 440px;
+	box-sizing: border-box;
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+	padding: 0 0 6px;
+}
+.cpf-gf-ms-panel[hidden] {
+	display: none;
+}
+.cpf-gf-ms-all {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	padding: 8px 10px;
+	border-bottom: 1px solid #dcdcde;
+	cursor: pointer;
+}
+.cpf-gf-ms-filter {
+	display: block;
+	width: calc(100% - 20px);
+	margin: 8px 10px;
+	box-sizing: border-box;
+}
+.cpf-gf-ms-list {
+	max-height: 240px;
+	overflow-y: auto;
+}
+.cpf-gf-ms-item {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	padding: 4px 10px;
+	cursor: pointer;
+}
+.cpf-gf-ms-item[hidden] {
+	display: none;
+}
+.cpf-gf-ms-item:hover {
+	background: #f0f0f1;
+}
+.cpf-gf-ms-none {
+	margin: 8px 10px 4px;
+	color: #646970;
+}
+
+/* Product search */
+.cpf-gf-products .cpf-gf-psearch {
+	width: 100%;
+	box-sizing: border-box;
+}
+.cpf-gf-results {
+	margin: 2px 0 0;
+	padding: 0;
+	list-style: none;
+	background: #fff;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	max-height: 240px;
+	overflow-y: auto;
+}
+.cpf-gf-results[hidden] {
+	display: none;
+}
+.cpf-gf-result {
+	display: block;
+	width: 100%;
+	text-align: left;
+	background: none;
+	border: 0;
+	padding: 7px 10px;
+	cursor: pointer;
+}
+.cpf-gf-result:hover,
+.cpf-gf-result:focus {
+	background: #f0f0f1;
+}
+.cpf-gf-msg {
+	padding: 7px 10px;
+	color: #646970;
+}
+.cpf-gf-pcount {
+	margin: 6px 0 0;
+}
+.cpf-gf-pcount:empty {
+	display: none;
+}
+.cpf-gf-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 8px 0 0;
+	padding: 0;
+	list-style: none;
+}
+.cpf-gf-chips li {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	padding: 2px 4px 2px 8px;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+	border-radius: 3px;
+}
+.cpf-gf-chip-x {
+	border: 0;
+	background: none;
+	cursor: pointer;
+	font-size: 18px;
+	line-height: 1;
+	color: #b32d2e;
+	padding: 0 4px;
+}
+
+@media (max-width: 782px) {
+	.cpf-gf-rule select.cpf-gf-type,
+	.cpf-gf-right,
+	.cpf-gf-ms-toggle {
+		width: 100%;
+		max-width: none;
+		flex: 1 1 100%;
+	}
+	.cpf-gf-ms-panel {
+		min-width: 0;
+		width: 100%;
+		max-width: none;
+	}
+}
+
+/* Product / Product Category tabs above "Add new Global FAQ".
+   They are links, so every state (normal, hover, focus, active, visited) is set here: no underline anywhere. */
+.cpf-gf-scope-tabs {
+	display: inline-flex;
+	max-width: 100%;
+	margin: 8px 0 18px;
+}
+.cpf-gf-scope-tab {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	margin: 0 0 0 -1px;
+	padding: 12px 24px;
+	background: #f6f7f7;
+	color: #2c3338;
+	border: 1px solid #c3c4c7;
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-decoration: none;
+	cursor: pointer;
+}
+.cpf-gf-scope-tab:first-child {
+	margin-left: 0;
+	border-radius: 5px 0 0 5px;
+}
+.cpf-gf-scope-tab:last-child {
+	border-radius: 0 5px 5px 0;
+}
+.cpf-gf-scope-tab:hover,
+.cpf-gf-scope-tab:focus,
+.cpf-gf-scope-tab:active {
+	background: #fff;
+	color: #2271b1;
+	text-decoration: none;
+}
+.cpf-gf-scope-tab.is-active,
+.cpf-gf-scope-tab.is-active:hover,
+.cpf-gf-scope-tab.is-active:focus,
+.cpf-gf-scope-tab.is-active:active {
+	position: relative;
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+	text-decoration: none;
+}
+.cpf-gf-scope-tab:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+/* Both icons: same size, and they follow the text colour (white on the active tab) */
+.cpf-gf-scope-tab .cpf-gf-tab-icon {
+	flex: none;
+	width: 22px;
+	height: 22px;
+	font-size: 22px;
+}
+@media (max-width: 480px) {
+	.cpf-gf-scope-tab {
+		padding: 10px 14px;
+		gap: 7px;
+		font-size: 15px;
+	}
+}
+/* Schema On/Off switch (same look as on the product and category editors) */
+.cpf-gf-form .cpf-schema-field .cpf-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	float: none;
+	width: auto;
+	margin: 0;
+	padding: 0;
+	cursor: pointer;
+}
+.cpf-gf-form .cpf-switch input[type="checkbox"] {
+	position: absolute;
+	opacity: 0;
+	width: 40px;
+	height: 22px;
+	margin: 0;
+	cursor: pointer;
+}
+.cpf-gf-form .cpf-switch-track {
+	position: relative;
+	flex: 0 0 40px;
+	width: 40px;
+	height: 22px;
+	border-radius: 11px;
+	background: #8c8f94;
+	transition: background 0.2s ease;
+}
+.cpf-gf-form .cpf-switch-track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+	transition: transform 0.2s ease;
+}
+.cpf-gf-form .cpf-switch input:checked ~ .cpf-switch-track {
+	background: #2271b1;
+}
+.cpf-gf-form .cpf-switch input:checked ~ .cpf-switch-track::after {
+	transform: translateX(18px);
+}
+.cpf-gf-form .cpf-switch input:focus-visible ~ .cpf-switch-track {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1;
+}
+.cpf-gf-form .cpf-switch .cpf-on,
+.cpf-gf-form .cpf-switch .cpf-off {
+	display: none;
+}
+.cpf-gf-form .cpf-switch .cpf-off {
+	display: inline;
+	color: #b32d2e;
+}
+.cpf-gf-form .cpf-switch input:checked ~ .cpf-switch-text .cpf-on {
+	display: inline;
+	color: #007017;
+}
+.cpf-gf-form .cpf-switch input:checked ~ .cpf-switch-text .cpf-off {
+	display: none;
+}
+.cpf-gf-form .cpf-schema-field .description {
+	margin: 6px 0 0;
+}
