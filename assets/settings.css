@@ -1,0 +1,190 @@
+/* Custom Product FAQ - settings page */
+.cpf-settings-wrap .cpf-tab-content {
+	max-width: 900px;
+}
+.cpf-settings-wrap .cpf-tab-content > h2:first-child {
+	margin-top: 20px;
+}
+.cpf-settings-wrap .form-table th {
+	width: 240px;
+}
+.cpf-settings-wrap .description {
+	color: #646970;
+}
+
+/* Shortcode tab */
+.cpf-shortcode-box {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	max-width: 560px;
+	margin: 12px 0 24px;
+}
+.cpf-shortcode-box input.code {
+	flex: 1;
+	min-width: 0;
+	font-size: 15px;
+	padding: 6px 10px;
+	background: #fff;
+}
+
+/* Info + Shortcode lists */
+.cpf-list {
+	list-style: disc;
+	margin: 8px 0 20px 20px;
+}
+.cpf-list li {
+	margin: 0 0 8px;
+	line-height: 1.5;
+}
+.cpf-filters {
+	max-width: 760px;
+}
+.cpf-filters td:first-child {
+	width: 260px;
+}
+
+/* Live preview (uses the real front-end accordion styles) */
+.cpf-preview-wrap {
+	max-width: 640px;
+	margin-top: 28px;
+	padding-top: 12px;
+	border-top: 1px solid #dcdcde;
+}
+.cpf-preview-wrap h3 {
+	margin-bottom: 4px;
+}
+.cpf-preview-wrap .cpf-faqs {
+	margin-top: 14px;
+}
+.cpf-preview-wrap .cpf-faqs-title {
+	margin: 0 0 14px;
+	padding: 0;
+	font-size: 22px;
+	line-height: 1.3;
+}
+.cpf-preview-wrap .cpf-faq-a p {
+	margin: 0 0 10px;
+	font-size: 14px;
+}
+.cpf-preview-wrap .cpf-faq > summary,
+.cpf-preview-wrap .cpf-faq > .cpf-faq-head {
+	font-size: 17px;
+}
+
+/* Enable FAQ Schema On/Off switch (same look as on the product, category and Global FAQ editors) */
+.cpf-settings-wrap .cpf-schema-field .cpf-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0;
+	padding: 0;
+	cursor: pointer;
+}
+.cpf-settings-wrap .cpf-switch input[type="checkbox"] {
+	position: absolute;
+	opacity: 0;
+	width: 40px;
+	height: 22px;
+	margin: 0;
+	cursor: pointer;
+}
+.cpf-settings-wrap .cpf-switch-track {
+	position: relative;
+	flex: 0 0 40px;
+	width: 40px;
+	height: 22px;
+	border-radius: 11px;
+	background: #8c8f94;
+	transition: background 0.2s ease;
+}
+.cpf-settings-wrap .cpf-switch-track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+	transition: transform 0.2s ease;
+}
+.cpf-settings-wrap .cpf-switch input:checked ~ .cpf-switch-track {
+	background: #2271b1;
+}
+.cpf-settings-wrap .cpf-switch input:checked ~ .cpf-switch-track::after {
+	transform: translateX(18px);
+}
+.cpf-settings-wrap .cpf-switch input:focus-visible ~ .cpf-switch-track {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1;
+}
+.cpf-settings-wrap .cpf-switch .cpf-on,
+.cpf-settings-wrap .cpf-switch .cpf-off {
+	display: none;
+}
+.cpf-settings-wrap .cpf-switch .cpf-off {
+	display: inline;
+	color: #b32d2e;
+}
+.cpf-settings-wrap .cpf-switch input:checked ~ .cpf-switch-text .cpf-on {
+	display: inline;
+	color: #007017;
+}
+.cpf-settings-wrap .cpf-switch input:checked ~ .cpf-switch-text .cpf-off {
+	display: none;
+}
+.cpf-settings-wrap .cpf-schema-field .description {
+	margin: 8px 0 0;
+}
+
+/* Info tab: cards (the white card around them is the tab itself, see tab-head.css) */
+.cpf-info-body {
+	padding: 0 0 4px;
+}
+.cpf-info-title {
+	margin: 28px 0 14px;
+	font-size: 17px;
+	font-weight: 600;
+	color: #1d2327;
+}
+.cpf-info-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+.cpf-info-card {
+	padding: 18px 20px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+.cpf-info-card h4 {
+	margin: 0 0 8px;
+	font-size: 15px;
+	font-weight: 600;
+	color: #1d2327;
+}
+.cpf-info-card p {
+	margin: 0;
+	line-height: 1.6;
+	color: #646970;
+	overflow-wrap: anywhere;
+}
+.cpf-info-notes {
+	padding: 6px 20px;
+	background: #fef9e7;
+	border: 1px solid #f0e3b0;
+	border-radius: 6px;
+}
+.cpf-info-notes p {
+	margin: 14px 0;
+	line-height: 1.6;
+	color: #3c434a;
+}
+@media (max-width: 782px) {
+	.cpf-info-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

@@ -1,0 +1,175 @@
+/* Tab icon in the product data box */
+#woocommerce-product-data ul.wc-tabs li.cpf_faq_options a::before {
+	font-family: Dashicons;
+	content: "\f223";
+}
+
+.cpf-heading-field {
+	margin: 0 0 14px;
+}
+.cpf-heading-field label {
+	display: block;
+	margin-bottom: 4px;
+}
+.cpf-heading-field input[type="text"] {
+	box-sizing: border-box;
+	display: block;
+	width: 95%;
+	max-width: 100%;
+}
+/* Inside the product data box WooCommerce floats labels and inputs; undo that for our field */
+#cpf_faq_data .cpf-heading-field {
+	margin: 0;
+	padding: 12px 12px 0;
+}
+#cpf_faq_data .cpf-heading-field label {
+	float: none;
+	width: auto;
+	margin: 0 0 4px;
+	padding: 0;
+}
+#cpf_faq_data .cpf-heading-field input[type="text"] {
+	box-sizing: border-box;
+	float: none !important;
+	width: 100% !important;
+	margin: 0 !important;
+}
+#cpf_faq_data .cpf-heading-field .description {
+	display: block;
+	clear: both;
+	margin: 4px 0 0;
+	padding: 0;
+	color: #646970;
+}
+/* FAQ schema On/Off switch */
+.cpf-schema-field {
+	margin: 0 0 14px;
+}
+.cpf-schema-field .cpf-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	float: none;
+	width: auto;
+	margin: 0;
+	padding: 0;
+	cursor: pointer;
+}
+.cpf-schema-field .cpf-switch input[type="checkbox"] {
+	position: absolute;
+	opacity: 0;
+	width: 40px;
+	height: 22px;
+	margin: 0 !important;
+	float: none !important;
+	cursor: pointer;
+}
+.cpf-switch-track {
+	position: relative;
+	flex: 0 0 40px;
+	width: 40px;
+	height: 22px;
+	border-radius: 11px;
+	background: #8c8f94;
+	transition: background 0.2s ease;
+}
+.cpf-switch-track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+	transition: transform 0.2s ease;
+}
+.cpf-switch input:checked ~ .cpf-switch-track {
+	background: #2271b1;
+}
+.cpf-switch input:checked ~ .cpf-switch-track::after {
+	transform: translateX(18px);
+}
+.cpf-switch input:focus-visible ~ .cpf-switch-track {
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1;
+}
+.cpf-switch .cpf-on,
+.cpf-switch .cpf-off {
+	display: none;
+}
+.cpf-switch .cpf-off {
+	display: inline;
+	color: #b32d2e;
+}
+.cpf-switch input:checked ~ .cpf-switch-text .cpf-on {
+	display: inline;
+	color: #007017;
+}
+.cpf-switch input:checked ~ .cpf-switch-text .cpf-off {
+	display: none;
+}
+.cpf-schema-field .description {
+	margin: 4px 0 0;
+}
+/* Inside the product data box WooCommerce floats labels; undo that for our switch */
+#cpf_faq_data .cpf-schema-field {
+	margin: 0;
+	padding: 12px 12px 0;
+}
+#cpf_faq_data .cpf-schema-field .cpf-switch {
+	float: none;
+	width: auto;
+	margin: 0;
+	padding: 0;
+}
+#cpf_faq_data .cpf-schema-field .description {
+	display: block;
+	clear: both;
+	margin: 4px 0 0;
+	padding: 0;
+	color: #646970;
+}
+.cpf-repeater {
+	padding: 12px;
+}
+.cpf-row {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	margin: 0 0 10px;
+	padding: 10px;
+}
+.cpf-row-head {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+.cpf-handle {
+	cursor: move;
+	color: #787c82;
+}
+.cpf-repeater input.cpf-q {
+	box-sizing: border-box;
+	flex: 1;
+	float: none !important;
+	width: 100% !important;
+	margin: 0 !important;
+}
+.cpf-repeater textarea.cpf-a {
+	box-sizing: border-box;
+	display: block;
+	float: none !important;
+	width: 100% !important;
+	margin: 0 !important;
+}
+.cpf-repeater .cpf-remove {
+	color: #b32d2e;
+}
+.cpf-placeholder {
+	height: 110px;
+	margin: 0 0 10px;
+	border: 1px dashed #2271b1;
+	background: #f0f6fc;
+}
